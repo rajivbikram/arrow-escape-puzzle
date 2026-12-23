@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Arrow Escape</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-secondary: #a855f7;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    header {
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h1 { font-size: 28px; color: var(--accent); margin-bottom: 8px; }
+    .subtitle { font-size: 14px; color: var(--text-muted); }
+    h2 { font-size: 20px; color: var(--accent-secondary); margin-top: 24px; margin-bottom: 12px; }
+    p, ul { margin-bottom: 14px; color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .highlight-box {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy for Arrow Escape</h1>
+      <p class="subtitle">Effective Date: December 2026 • Developer: Rajiv Shah (rajivbikramshah@gmail.com)</p>
+    </header>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> Arrow Escape is an offline-ready logic puzzle game. You do not need an account to play. An optional Google Sign-In is provided solely for cloud progress backup and public leaderboard scores. We do not sell your personal data.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>We believe in minimal data collection:</p>
+    <ul>
+      <li><strong>Local Gameplay Data (Stored on Your Device):</strong> Your level progress, stars, Sparks, hint inventory, daily streaks, cosmetics, and settings are saved locally in an on-device database (Room SQLite). This data stays on your device unless you choose to back it up.</li>
+      <li><strong>Optional Google Sign-In &amp; Cloud Sync:</strong> If you voluntarily sign in with your Google Account (via Android Credential Manager &amp; Firebase Authentication), we collect your Firebase User Identifier (UID) and public display name. This data is used strictly to:
+        <ul>
+          <li>Back up and restore your puzzle progress via Google Cloud Firestore.</li>
+          <li>Display your chosen display name, avatar, level, stars, and XP score on the Global Leaderboard.</li>
+        </ul>
+      </li>
+      <li>We <strong>do not</strong> access your contacts, camera, microphone, photos, precise location, or private files.</li>
+    </ul>
+
+    <h2>2. Data Encryption and Security</h2>
+    <p>All network traffic with Google Cloud servers (Firebase Authentication and Cloud Firestore) is encrypted in transit using standard HTTPS and Transport Layer Security (TLS).</p>
+
+    <h2>3. Advertising</h2>
+    <p>Arrow Escape Version 1.0 is completely <strong>ad-free</strong>. No advertising identifiers (Google Advertising ID) or advertising SDKs are active in this release.</p>
+
+    <h2>4. App Permissions</h2>
+    <ul>
+      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Used strictly for cloud save synchronization and leaderboard updates when connected.</li>
+      <li><strong>VIBRATE:</strong> Used solely to provide tactile haptic feedback during gameplay (can be toggled off in Settings).</li>
+      <li><strong>POST_NOTIFICATIONS:</strong> Optional permission requested only if you choose to enable the daily streak reminder notification.</li>
+    </ul>
+
+    <h2>5. Data Deletion and Account Removal</h2>
+    <p>You have full control over your data at any time:</p>
+    <ul>
+      <li><strong>In-App Cloud Data Deletion:</strong> Go to <em>Profile → Delete Cloud Data</em>. This immediately and permanently deletes your Firebase cloud backup and leaderboard entry.</li>
+      <li><strong>In-App Local Reset:</strong> Go to <em>Settings → Reset All Progress</em> to wipe all local save files from your device.</li>
+      <li><strong>Manual Deletion Request:</strong> You can request complete deletion of all cloud records associated with your account by emailing <a href="mailto:rajivbikramshah@gmail.com">rajivbikramshah@gmail.com</a> with the subject line <em>"Data Deletion Request - Arrow Escape"</em>. Your request will be fulfilled within 30 days.</li>
+    </ul>
+
+    <h2>6. Children’s Privacy</h2>
+    <p>Arrow Escape is intended for a general audience aged 13 and older. We do not knowingly collect personal identifiable information from children under 13.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or concerns regarding this Privacy Policy or data handling, please contact:</p>
+    <p>
+      <strong>Developer:</strong> Rajiv Shah<br>
+      <strong>Email:</strong> <a href="mailto:rajivbikramshah@gmail.com">rajivbikramshah@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Arrow Escape. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
