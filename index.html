@@ -3,121 +3,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Arrow Escape Puzzle</title>
+  <title>Arrow Escape Puzzle — Official Homepage</title>
+  <meta name="google-site-verification" content="mD-wlHvkVAKpYWgqWf80tYBdRkPtMPSdIQ28s19l_-A" />
+  <meta name="description" content="Official website for Arrow Escape Puzzle, an offline-ready directional arrow logic puzzle game for Android with 10,000+ levels, Daily Challenges, and optional Google cloud save.">
+  <!-- Paste your Google Search Console verification meta tag right below this line: -->
+  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE_HERE" /> -->
   <style>
     :root {
       --bg: #0f172a;
+      --bg-grad: radial-gradient(circle at top right, rgba(168, 85, 247, 0.22), transparent 45%),
+                 radial-gradient(circle at bottom left, rgba(56, 189, 248, 0.18), transparent 45%),
+                 #0f172a;
       --card-bg: #1e293b;
+      --card-soft: rgba(30, 41, 59, 0.72);
       --text: #f1f5f9;
       --text-muted: #94a3b8;
       --accent: #38bdf8;
-      --accent-secondary: #a855f7;
+      --accent-mint: #34d399;
       --border: #334155;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 24px 16px;
-    }
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background: var(--card-bg);
-      padding: 32px;
-      border-radius: 16px;
-      border: 1px solid var(--border);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-    }
-    header {
-      margin-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 16px;
-    }
-    h1 { font-size: 28px; color: var(--accent); margin-bottom: 8px; }
-    .subtitle { font-size: 14px; color: var(--text-muted); }
-    h2 { font-size: 20px; color: var(--accent-secondary); margin-top: 24px; margin-bottom: 12px; }
-    p, ul { margin-bottom: 14px; color: var(--text); }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    .highlight-box {
-      background: rgba(56, 189, 248, 0.08);
-      border-left: 4px solid var(--accent);
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin: 20px 0;
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg-grad); color: var(--text); line-height: 1.65; min-height: 100vh; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    footer {
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 13px;
-      color: var(--text-muted);
-      text-align: center;
-    }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px 20px 48px; }
+    nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 36px; }
+    .brand { font-size: 18px; font-weight: 800; color: #fff; }
+    .nav-links { display: flex; gap: 18px; font-size: 14px; font-weight: 600; }
+    .hero { background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 36px 28px; text-align: center; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); margin-bottom: 28px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-mint); background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.35); padding: 4px 12px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.15; margin-bottom: 12px; background: linear-gradient(90deg, #38bdf8, #f472b6, #facc15); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero p { max-width: 650px; margin: 0 auto 24px; color: var(--text-muted); font-size: 16px; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 15px; }
+    .btn-primary { background: linear-gradient(135deg, #0ea5e9, #a855f7); color: #ffffff; }
+    .btn-secondary { background: rgba(255, 255, 255, 0.07); color: #f1f5f9; border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card { background: var(--card-soft); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    .card h2 { font-size: 17px; color: #fff; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--text-muted); }
+    .section { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+    .section h2 { font-size: 20px; color: var(--accent); margin-bottom: 10px; }
+    .section p, .section li { font-size: 15px; color: var(--text); }
+    .section ul { padding-left: 20px; margin-top: 8px; }
+    .section li { margin-bottom: 6px; }
+    footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 13px; color: var(--text-muted); }
+    .footer-links { margin-bottom: 8px; display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <h1>Privacy Policy for Arrow Escape Puzzle</h1>
-      <p class="subtitle">Effective Date: December 2026 • Developer: Rajiv Shah (rajivbikramshah@gmail.com)</p>
-    </header>
+    <nav>
+      <div class="brand">➤ Arrow Escape Puzzle</div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#data-transparency">Google Sign-In</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#data-deletion">Data Deletion</a>
+      </div>
+    </nav>
 
-    <div class="highlight-box">
-      <strong>Summary:</strong> Arrow Escape is an offline-ready logic puzzle game. You do not need an account to play. An optional Google Sign-In is provided solely for cloud progress backup and public leaderboard scores. We do not sell your personal data.
-    </div>
+    <section class="hero">
+      <div class="badge">Android Puzzle Game • Offline Ready</div>
+      <h1>Arrow Escape Puzzle</h1>
+      <p>Clear the path and free every arrow across <strong>10,000+ clever directional logic levels</strong>. Think ahead, unlock gates, trigger chain reactions, and master special mechanics — playable anytime offline with optional Google cloud save and global leaderboards.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rajivbikram.arrowescape" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
 
-    <h2>1. Information We Collect</h2>
-    <p>We believe in minimal data collection:</p>
-    <ul>
-      <li><strong>Local Gameplay Data (Stored on Your Device):</strong> Your level progress, stars, Sparks, hint inventory, daily streaks, cosmetics, and settings are saved locally in an on-device database (Room SQLite). This data stays on your device unless you choose to back it up.</li>
-      <li><strong>Optional Google Sign-In &amp; Cloud Sync:</strong> If you voluntarily sign in with your Google Account (via Android Credential Manager &amp; Firebase Authentication), we collect your Firebase User Identifier (UID) and public display name. This data is used strictly to:
-        <ul>
-          <li>Back up and restore your puzzle progress via Google Cloud Firestore.</li>
-          <li>Display your chosen display name, avatar, level, stars, and XP score on the Global Leaderboard.</li>
-        </ul>
-      </li>
-      <li>We <strong>do not</strong> access your contacts, camera, microphone, photos, precise location, or private files.</li>
-    </ul>
+    <section id="features" class="grid">
+      <div class="card">
+        <h2>10,000+ Levels &amp; Endless Mode</h2>
+        <p>Progress from gentle introductory grids to intricate multi-stage mazes across themed worlds, plus endless procedural puzzles beyond Level 10,000.</p>
+      </div>
+      <div class="card">
+        <h2>Creative Puzzle Mechanics</h2>
+        <p>Master Ghost Arrows, Color-Paint Dye tiles, Wrap-Around Rim edges, Pushable Crates, portals, conveyor belts, wind lanes, sticky webs, and linked switches.</p>
+      </div>
+      <div class="card">
+        <h2>Daily Challenges &amp; Arenas</h2>
+        <p>Solve fresh daily puzzles to grow your streak and test your skills in dedicated Challenge Modes including the Phantom &amp; Crates arena.</p>
+      </div>
+      <div class="card">
+        <h2>Offline Play &amp; Ad-Free v1.0</h2>
+        <p>All core levels save locally on your device using SQLite (Room) with no account required. Version 1.0 ships completely ad-free.</p>
+      </div>
+    </section>
 
-    <h2>2. Data Encryption and Security</h2>
-    <p>All network traffic with Google Cloud servers (Firebase Authentication and Cloud Firestore) is encrypted in transit using standard HTTPS and Transport Layer Security (TLS).</p>
+    <section id="data-transparency" class="section">
+      <h2>Optional Google Sign-In &amp; Cloud Sync</h2>
+      <p>You can play the entire game without signing in. If you voluntarily choose <strong>Sign in with Google</strong> inside the Profile or Leaderboard screen, Arrow Escape Puzzle uses Google Sign-In exclusively to:</p>
+      <ul>
+        <li>Back up and restore your puzzle progress, stars, unlocked cosmetics, and streaks via Google Firebase Cloud Firestore.</li>
+        <li>Display your chosen in-game display name, avatar, XP level, and stage progress on the optional Global Leaderboard.</li>
+      </ul>
+      <p style="margin-top: 10px;">We never sell, rent, or share your personal data with third parties or advertisers. For full details, visit our <a href="privacy.html">Privacy Policy</a> and <a href="privacy.html#data-deletion">Data Deletion Instructions</a>.</p>
+    </section>
 
-    <h2>3. Advertising</h2>
-    <p>Arrow Escape Version 1.0 is completely <strong>ad-free</strong>. No advertising identifiers (Google Advertising ID) or advertising SDKs are active in this release.</p>
-
-    <h2>4. App Permissions</h2>
-    <ul>
-      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Used strictly for cloud save synchronization and leaderboard updates when connected.</li>
-      <li><strong>VIBRATE:</strong> Used solely to provide tactile haptic feedback during gameplay (can be toggled off in Settings).</li>
-      <li><strong>POST_NOTIFICATIONS:</strong> Optional permission requested only if you choose to enable the daily streak reminder notification.</li>
-    </ul>
-
-    <h2>5. Data Deletion and Account Removal</h2>
-    <p>You have full control over your data at any time:</p>
-    <ul>
-      <li><strong>In-App Cloud Data Deletion:</strong> Go to <em>Profile → Delete Cloud Data</em>. This immediately and permanently deletes your Firebase cloud backup and leaderboard entry.</li>
-      <li><strong>In-App Local Reset:</strong> Go to <em>Settings → Reset All Progress</em> to wipe all local save files from your device.</li>
-      <li><strong>Manual Deletion Request:</strong> You can request complete deletion of all cloud records associated with your account by emailing <a href="mailto:rajivbikramshah@gmail.com">rajivbikramshah@gmail.com</a> with the subject line <em>"Data Deletion Request - Arrow Escape"</em>. Your request will be fulfilled within 30 days.</li>
-    </ul>
-
-    <h2>6. Children’s Privacy</h2>
-    <p>Arrow Escape is intended for a general audience aged 13 and older. We do not knowingly collect personal identifiable information from children under 13.</p>
-
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions or concerns regarding this Privacy Policy or data handling, please contact:</p>
-    <p>
-      <strong>Developer:</strong> Rajiv Shah<br>
-      <strong>Email:</strong> <a href="mailto:rajivbikramshah@gmail.com">rajivbikramshah@gmail.com</a>
-    </p>
+    <section class="section">
+      <h2>App Information &amp; Support</h2>
+      <ul>
+        <li><strong>App Name:</strong> Arrow Escape Puzzle</li>
+        <li><strong>Android Package ID:</strong> <code>com.rajivbikram.arrowescape</code></li>
+        <li><strong>Developer:</strong> Rajiv Shah</li>
+        <li><strong>Support Email:</strong> <a href="mailto:rajivbikramshah@gmail.com">rajivbikramshah@gmail.com</a></li>
+      </ul>
+    </section>
 
     <footer>
-      &copy; 2026 Arrow Escape. All rights reserved.
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#data-deletion">Data Deletion</a>
+        <a href="mailto:rajivbikramshah@gmail.com">Contact Support</a>
+      </div>
+      <p>&copy; 2026 Rajiv Shah — Arrow Escape Puzzle. All rights reserved.</p>
     </footer>
   </div>
 </body>
